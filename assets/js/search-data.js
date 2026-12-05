@@ -26,12 +26,7 @@ ninja.data = [{
         },{id: "news-join-dreame-as-a-lidar-perception-r-amp-amp-d-intern",
           title: 'Join DREAME as a LiDAR Perception R&D Intern',
           description: "",
-          section: "News",handler: () => {window.location.href = "/zhijingwu.github.io/news/";},},{id: "projects-a-temporal-extension-of-sc-noise-gpis",
-          title: 'A temporal extension of SC-noise GPIS',
-          description: "Implemented a space–time GPIS using a separable 4D sparse-convolution noise",
-          section: "Projects",handler: () => {
-              window.location.href = "/zhijingwu.github.io/projects/9_project/";
-            },},{id: "projects-vr-jam-room",
+          section: "News",handler: () => {window.location.href = "/zhijingwu.github.io/news/";},},{id: "projects-vr-jam-room",
           title: 'VR Jam Room',
           description: "A virtual reality space for collaborative, embodied musical improvisation and jamming",
           section: "Projects",handler: () => {
